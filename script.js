@@ -9,13 +9,12 @@ const citations = {
   primaryClass = {cs.LG},
   url = {https://arxiv.org/abs/2601.22510}
 }`,
-  transfer: `@misc{zhao2026crosstraittransfer,
-  title = {Cross-Trait Transfer in Subliminal Learning},
+  transfer: `@inproceedings{zhao2027crosstraittransfer,
+  title = {{Cross-Trait Transfer in Subliminal Learning}},
   author = {Xingyu Zhao and Yiqiao Zhong},
-  year = {2026},
-  eprint = {2610.04260},
-  archivePrefix = {arXiv},
-  url = {https://arxiv.org/abs/2610.04260}
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year = {2027},
+  url = {https://openreview.net/forum?id=g6MHBrNkuB}
 }`
 };
 const dialog = document.querySelector('#citation-dialog');
